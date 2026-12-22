@@ -38,6 +38,7 @@ Spend tokens to buy certainty: machine-checked contracts, effect types, solvers 
 | [Vow](https://github.com/vow-lang/vow) | Machine-checked vows discharged by ESBMC bounded model checking | active |
 | [Aver](https://github.com/jasisz/aver) | Functions carry intent, effects and a verify block exporting to Lean 4 / Dafny | active |
 | [Intent](https://github.com/lhaig/intent) | Mandatory pre/postconditions checked by Z3; one source targets Rust, JS, Wasm | active |
+| [BuildLang](https://github.com/HarperZ9/buildlang) | Effect annotations (`~`), `requires`/`ensures` contracts checked by a built-in algebraic solver (no external Z3), one canonical formatter fixpoint | active |
 
 ## Orchestration
 
